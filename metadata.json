@@ -1,0 +1,6 @@
+{
+  "name": "ClearLend — Loan Eligibility Predictor",
+  "description": "Instant interactive loan eligibility, EMI, and debt-to-income predictor for informed borrowing decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
